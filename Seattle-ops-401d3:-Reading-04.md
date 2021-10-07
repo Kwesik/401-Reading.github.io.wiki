@@ -1,0 +1,5 @@
+# CIS Benchmarks
+
+CIS (Center for internet security) creates benchmarks which documented industry best practices to secure IT systems, software, and networks.  CIS has created benchmarks for several different operating systems such as Debian Linux, Ubuntu Linux, Amazon Linux. CentOS Linux, Oracle Linux and more.  CIS benchmarks are developed based on the cybersecurity professional community consensus globally.  CIS allows subject matter experts to continuously identifying and refining these security best practices.  
+
+CIS offers 2 levels of benchmarks, Level 1 cover base-level configurations that are easier to implement and have minimal impact on business functionality. Level 2 is intended for high-security environments and requires more coordination and planning to implement with minimal business disruption.
